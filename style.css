@@ -1,0 +1,95 @@
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#6a11cb,#2575fc);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+margin:0;
+}
+
+.container{
+text-align:center;
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+position: relative;
+}
+
+h1{
+margin-bottom:10px;
+}
+
+#status{
+margin-bottom:20px;
+font-weight:bold;
+font-size:1.2rem;
+}
+
+.board{
+display:grid;
+grid-template-columns:repeat(3,100px);
+grid-template-rows:repeat(3,100px);
+gap:10px;
+justify-content:center;
+margin-bottom:20px;
+position: relative;
+}
+
+.cell{
+width:100px;
+height:100px;
+background:#f2f2f2;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:2rem;
+cursor:pointer;
+border-radius:8px;
+transition:0.2s;
+position: relative;
+}
+
+.cell:hover{
+background:#e0e0e0;
+}
+
+button{
+padding:10px 20px;
+border:none;
+background:#2575fc;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1a5ed8;
+}
+
+/* Win line */
+#line{
+position: absolute;
+height: 6px;
+background: red;
+top: 0;
+left: 0;
+transform-origin: left center;
+transition: all 0.5s ease;
+display: none;
+z-index: 10;
+}
+#line{
+position: absolute;
+height: 6px;
+background: red;
+top: 0;
+left: 0;
+transform-origin: left center;
+transition: all 0.4s ease;
+display: none;
+z-index: 10;
+border-radius:3px;
+}
